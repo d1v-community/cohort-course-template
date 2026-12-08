@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -214,6 +224,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Create cohort, lesson, and enrollment tables",
       "Grant student access after successful payment",
       "Replace placeholder content with curriculum and session views"
+    ]
+  },
+  "login": {
+    "eyebrow": "Student login",
+    "title": "Turn enrollment into a structured student entry, not a dead-end confirmation page.",
+    "description": "Sign in to access cohort schedules, prep work, and the learner dashboard tied to your seat.",
+    "audience": "Applicants, enrolled students, and cohort operators",
+    "emailLabel": "Student email",
+    "emailPlaceholder": "student@course.com",
+    "emailHint": "Use the email linked to your cohort seat, application, or enrollment payment.",
+    "trustPoints": [
+      "Students can move from payment into onboarding and schedule clarity immediately.",
+      "Seat status, live-session timing, and prep work stay attached to one learner account.",
+      "The login entry sets the tone for a guided course instead of a bare utility flow."
     ]
   },
   "heroMetrics": [
